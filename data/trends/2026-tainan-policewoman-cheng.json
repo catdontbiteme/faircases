@@ -2,24 +2,24 @@
   {
     "date": "2026-04-27",
     "ptt": 152,
-    "news": 14,
-    "trends": 41
+    "news": 13,
+    "trends": 38
   },
   {
     "date": "2026-05-04",
     "ptt": 35,
-    "news": 46,
-    "trends": 32
+    "news": 47,
+    "trends": 34
   },
   {
     "date": "2026-05-11",
-    "trends": 0,
+    "trends": 1,
     "ptt": 7,
     "news": 2
   },
   {
     "date": "2026-05-18",
-    "trends": 1,
+    "trends": 0,
     "ptt": 1
   },
   {
@@ -151,6 +151,10 @@
   },
   {
     "date": "2026-11-23",
+    "trends": 0
+  },
+  {
+    "date": "2026-11-30",
     "trends": 0
   }
 ]
